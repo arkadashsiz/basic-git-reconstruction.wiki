@@ -1,0 +1,2 @@
+# introduction
+this is a basic offline reconstruction of git using c language for the final project of Fundamentals of Programming course of Computer Engineering department of Sharif University of Technology, fall semester of 2023
